@@ -402,6 +402,21 @@ const SCANNERS = [
       <rect x="8" y="8" width="20" height="20" rx="3"/><rect x="36" y="8" width="20" height="20" rx="3" fill="currentColor" fill-opacity=".3"/>
       <rect x="8" y="36" width="20" height="20" rx="3" fill="currentColor" fill-opacity=".3"/><rect x="36" y="36" width="20" height="20" rx="3"/>
       <path d="M14 22 22 14M46 14v8M42 18h8M14 46h8M42 42l8 8M50 42l-8 8"/></svg>`
+  },
+  {
+    title: "NIFTY PEG Z-Score & Valuation Ratios",
+    tag: "Index Valuation · Any NIFTY Index",
+    url: "https://nifty-peg-z.streamlit.app",
+    accent: "#1f3b73", accent2: "#2a9d8f",
+    isNew: true,
+    desc: "Shows how cheap or expensive NIFTY 50 — or any other NiftyIndices equity index, picked from a dropdown — is against its own history. It works out the index’s PEG ratio (P/E ÷ 3- or 5-year earnings growth) and turns it into a Z-score, alongside P/B, dividend yield, earnings yield, the bond-equity gap with the 10-year G-Sec, ROE and payout. A back-test shows what the index returned 1, 3 and 5 years after each ‘cheap’ signal, using total returns with dividends. Useful for judging whether the broad market or a sector is a good place to add money.",
+    chips: ["PEG Z-score","P/B · Dividend yield","Bond-equity gap","1/3/5-year back-test"],
+    logo: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 56h48M8 56V8"/>
+      <path d="M8 44h48" stroke-width="1.6" stroke-opacity=".45" stroke-dasharray="3 4"/>
+      <path d="M8 24h48" stroke-width="1.6" stroke-opacity=".45" stroke-dasharray="3 4"/>
+      <path d="M12 34 20 26 27 38 35 22 42 46 50 30 56 36"/>
+      <circle cx="42" cy="46" r="3" fill="currentColor"/></svg>`
   }
 ];
 
