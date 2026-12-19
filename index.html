@@ -357,7 +357,6 @@ const SCANNERS = [
     tag: "Forensic · Governance Red Flags",
     url: "https://forensic-screener.streamlit.app",
     accent: "#5b3fd1", accent2: "#e0434b",
-    isNew: true,
     desc: "Examines a listed NSE company for the kind of warning signs short-sellers look for — profits not backed by cash flow, swelling receivables or inventory, rising leverage, dilution, promoter pledging and other governance concerns — using Screener.in fundamentals, with rules adapted to the company’s sector. Useful as a due-diligence check before committing money to a stock.",
     chips: ["Red flags","Earnings quality","Governance","Sector rules"],
     logo: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
@@ -370,7 +369,6 @@ const SCANNERS = [
     tag: "Swing Trading · LinReg Z × Momentum",
     url: "https://linreg-z-vms-momentum-scanner.streamlit.app/?sym=NIFTY&tf=W",
     accent: "#3b5bdb", accent2: "#9c36b5",
-    isNew: true,
     desc: "Measures how far price has stretched from its linear-regression trend as a Z-score, with weekly set-ups and daily entry signals, and pairs it with a momentum entry engine to show whether a stock or index is at, or near, a swing-trade entry on both systems. Opens on NIFTY (weekly); enter any NSE symbol for a single-company view. Useful for timing entries within an established trend.",
     chips: ["Regression channel","Z-score","Momentum","Weekly · Daily"],
     logo: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
@@ -383,7 +381,6 @@ const SCANNERS = [
     tag: "Institutional Flows · Sector & Stock",
     url: "https://fii-dii-tracker.streamlit.app",
     accent: "#0e3d7e", accent2: "#00b894",
-    isNew: true,
     desc: "Tracks where foreign (FII/FPI) and domestic institutions (mutual funds, insurance, pension) are moving money — by sector and by stock — as early as public data allows. Brings together daily cash flows, NSDL fortnightly sector flows, bulk/block deals, SAST filings, monthly mutual-fund portfolios and quarterly shareholding into colourful infographics: a sector treemap, a rotation quadrant, a flow heatmap and a smart-money strength score for each stock. Every figure carries its “data last updated on” date, and past snapshots are kept for then-vs-now comparison.",
     chips: ["FII / FPI","Mutual funds","Sector rotation","Smart-money score"],
     logo: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
@@ -395,7 +392,6 @@ const SCANNERS = [
     tag: "NIFTY Derivatives · Who Is Positioned How",
     url: "https://participant-bias-matrix.streamlit.app",
     accent: "#f2711c", accent2: "#e0434b",
-    isNew: true,
     desc: "Reads NSE’s participant-wise open interest and volume — FIIs, DIIs, proprietary traders and clients — across index futures and options, together with FII derivatives statistics, and turns them into short- and medium-term NIFTY bias ratios. Easy infographics show who is net long or short and how that positioning is shifting day by day. Useful for spotting a change in market bias from the way the big participants are positioned.",
     chips: ["Participant OI","FII derivatives","Long/short ratio","NIFTY bias"],
     logo: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
@@ -404,19 +400,31 @@ const SCANNERS = [
       <path d="M14 22 22 14M46 14v8M42 18h8M14 46h8M42 42l8 8M50 42l-8 8"/></svg>`
   },
   {
-    title: "NIFTY PEG Z-Score & Valuation Ratios",
-    tag: "Index Valuation · Any NIFTY Index",
+    title: "Index (Market Cap & Sector Wise) Valuation and Relative Strength Dashboard",
+    tag: "Index Valuation · Relative Strength",
     url: "https://nifty-peg-z.streamlit.app",
-    accent: "#1f3b73", accent2: "#2a9d8f",
+    accent: "#7c3aed", accent2: "#ec4899",
     isNew: true,
-    desc: "Shows how cheap or expensive NIFTY 50 — or any other NiftyIndices equity index, picked from a dropdown — is against its own history. It works out the index’s PEG ratio (P/E ÷ 3- or 5-year earnings growth) and turns it into a Z-score, alongside P/B, dividend yield, earnings yield, the bond-equity gap with the 10-year G-Sec, ROE and payout. A back-test shows what the index returned 1, 3 and 5 years after each ‘cheap’ signal, using total returns with dividends. Useful for judging whether the broad market or a sector is a good place to add money.",
-    chips: ["PEG Z-score","P/B · Dividend yield","Bond-equity gap","1/3/5-year back-test"],
+    desc: "Covers every NIFTY broad-market, market-cap, sectoral and thematic index. Shows P/E, P/B, dividend yield, PEG, earnings-yield gap and their Z-scores against each index’s own history, relative strength versus the NIFTY 500 with an RRG quadrant, cheap/expensive signal buckets and a Backtest Lab where you set your own entry rule and see what followed over 1 month to 5 years. Useful for judging which market segments and sectors look cheap or stretched, and which are gaining strength.",
+    chips: ["Valuation Z-scores","PEG","Relative strength","Backtest Lab"],
     logo: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M8 56h48M8 56V8"/>
-      <path d="M8 44h48" stroke-width="1.6" stroke-opacity=".45" stroke-dasharray="3 4"/>
-      <path d="M8 24h48" stroke-width="1.6" stroke-opacity=".45" stroke-dasharray="3 4"/>
-      <path d="M12 34 20 26 27 38 35 22 42 46 50 30 56 36"/>
-      <circle cx="42" cy="46" r="3" fill="currentColor"/></svg>`
+      <path d="M8 56h48M8 56V8"/><rect x="14" y="34" width="8" height="16" rx="1.5" fill="currentColor" fill-opacity=".3"/>
+      <rect x="28" y="24" width="8" height="26" rx="1.5"/><rect x="42" y="14" width="8" height="36" rx="1.5" fill="currentColor" fill-opacity=".3"/>
+      <path d="M12 30 26 20 38 24 54 10"/></svg>`
+  },
+  {
+    title: "NSE Stocks Sector-wise Valuation and Relative Strength Dashboard",
+    tag: "Stock Valuation · Relative Strength",
+    url: "https://nifty500-valuation-momentum-investing-scanner.streamlit.app",
+    accent: "#0891b2", accent2: "#7c3aed",
+    isNew: true,
+    desc: "The same approach applied to each NIFTY 500 stock, grouped by sector, with daily history since 2010 adjusted for bonuses and splits. Shows each stock’s P/E, P/B and PEG Z-scores against its own past, relative strength versus the NIFTY 500 (NIFTY 50 optional), RRG quadrants, four signal buckets with sector tags, and a Backtest Lab with a “Who meets this rule today?” scan across the whole universe. Useful for finding stocks that are both reasonably valued and gaining strength.",
+    chips: ["NIFTY 500","Sector-wise","Valuation Z-scores","Momentum · RS"],
+    logo: `<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 14v36M14 20h0"/><rect x="10" y="22" width="8" height="18" rx="1.5" fill="currentColor" fill-opacity=".3"/>
+      <path d="M32 10v40"/><rect x="28" y="16" width="8" height="22" rx="1.5"/>
+      <path d="M50 8v36"/><rect x="46" y="12" width="8" height="16" rx="1.5" fill="currentColor" fill-opacity=".3"/>
+      <path d="M8 56h48"/></svg>`
   }
 ];
 
